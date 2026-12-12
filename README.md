@@ -1,5 +1,7 @@
 # Touchulator
 
+![Window_Preview](https://github.com/ZUEDAWARE/Touchulator-by-ZUEDA/blob/main/Touchulator_Preview_Window.png?raw=true)
+
 Turn your laptop touchpad into a touchscreen for drawing.
 
 Touchulator maps what you do on a precision touchpad into real Windows touch input, so art programs that support touch or pen-style input can be used with the touchpad as a small drawing surface. No drivers, no installer: a single `.exe` with a glassy little window and a big button.
