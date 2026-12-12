@@ -10,6 +10,8 @@ Made by **ZUEDAWARE**. Free software, share it around!
 
 ## Features
 
+![Gestures_Preview](https://github.com/ZUEDAWARE/Touchulator-by-ZUEDA/blob/main/Touch_Input_Demo.gif)
+
 - One-click touch mode: press the big button and the touchpad acts as a touchscreen. Press it again to turn it off.
 - Block Windows gestures: while touch mode is on, the three and four finger swipes and taps are paused so they do not interrupt your drawing. Your own settings are saved first and put back when you turn touch mode off or close the program. If the program is ever closed abruptly, they are restored on the next start.
 - Themes: a built-in theme editor with colors, patterns, icon shapes, button shapes and optional custom background images. Right-click a theme for more options.
