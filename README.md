@@ -51,12 +51,11 @@ py touchpad_gui.py
 
 ## Customizing
 
-Drop your own PNG files into `Icons\` and `Patterns\` and they show up in the theme editor. See [CUSTOMIZING.txt](CUSTOMIZING.txt) for image sizes, transparency, and the `_color` naming trick for keeping your own colors.
+Drop your own PNG files into `Icons\` and `Patterns\` and they show up in the theme editor. See CUSTOMIZING.txt in the source files for image sizes, transparency, and the `_color` naming trick for keeping your own colors.
 
 ## Languages
 
 Use the **ENG** and **ESP** buttons at the bottom right of the window.
-
 There is also another hidden language...
 
 ## Project layout
@@ -72,7 +71,7 @@ There is also another hidden language...
 
 ## Credits
 
-- Font: Orbitron by Matt McInerney, SIL Open Font License 1.1. See [FONT_CREDITS.txt](FONT_CREDITS.txt).
+- Font: Orbitron by Matt McInerney, SIL Open Font License 1.1.
 - PayPal glyph from Simple Icons (CC0). PayPal is a trademark of PayPal, Inc.
 
 ## Support
